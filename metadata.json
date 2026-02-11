@@ -1,0 +1,7 @@
+{
+  "name": "Gemini 3 Studio | Universal AI",
+  "description": "High-performance AI chat interface with integrated Gemini 3 creative tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
